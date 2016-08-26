@@ -10,11 +10,11 @@ A unit of digital (binary) information, consisting of either a 1 or 0, (alternat
 
 # Byte
 
-A set of bits, usually 8 of them. Almost all computer architectures deal with bytes, not individual bits. In particular with storage, you will mostly hear people talk about bytes (megabytes, gigabytes, etc.) not bits. 
+A set of bits, usually eight of them. Almost all computer architectures deal with bytes, not individual bits. In particular with storage, you will mostly hear people talk about bytes (megabytes, gigabytes, etc.) not bits. 
 
 # Block
 
-A group of (usually) bytes. Drives organize storage into blocks (for many good reasons), and read or write to whole blocks at a time, rather than to individual bytes. Drives can be configured with different _block sizes_, as a trade-off between speed and efficient storage. In principle, the block size could be one byte. This would be efficient in terms of storage but slow for both reading and writing.
+A group of consecutive bytes. Drives organize storage into blocks (for many good reasons), and read or write to whole blocks at a time, rather than to individual bytes. Drives can be configured with different _block sizes_, as a trade-off between speed and efficient storage. In principle, the block size could be one byte. This would be efficient in terms of storage but slow for both reading and writing.
 
 # Device node
 
