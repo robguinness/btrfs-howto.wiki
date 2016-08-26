@@ -10,6 +10,8 @@ Not necessarily the best place to start, but it has a collection of in depth res
 
 Sent to me by a friend, this gave me a kick-in-the-butt to learn about Btrfs. I have experienced "bitrot" on some images that are less than 15 years old, so the idea of trying to save a whole lifetime of photos and videos for posterity doesn't seem feasible with a traditional filesystem and back-up strategy.
 
-# Detailed How-to
+# Detailed How-tos
 
 [How to Create and Manage Btrfs File System in Linux](http://www.tecmint.com/create-btrfs-filesystem-in-linux/)
+
+[A Beginner's Guide To btrfs](https://www.howtoforge.com/a-beginners-guide-to-btrfs)
