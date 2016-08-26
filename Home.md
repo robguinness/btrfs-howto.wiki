@@ -2,6 +2,6 @@ Welcome to the btrfs-howto wiki! Here you will find a collection of resources to
 
 # Table of Contents
 
-## Goals
+## [[Goals|goals]]
 
-## Good Reading
+## [[Good Reading|good-reading]]
