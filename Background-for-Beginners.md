@@ -4,6 +4,8 @@ It is organized in a series of "What is" questions. For example, "What is a file
 
 # Bit
 
+A unit of digital (binary) information, consisting of either a 1 or 0, (alternatively, TRUE or FALSE)
+
 # Byte
 
 # Block
