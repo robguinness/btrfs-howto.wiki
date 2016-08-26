@@ -1,0 +1,1 @@
+This page has some very basic beginner's stuff for those who need it (myself included!).
