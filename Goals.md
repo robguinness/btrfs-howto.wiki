@@ -1,6 +1,6 @@
 Here are my general goals, which I will aim to achieve using Btrfs.
 
-I have a personal data trove, containing many types of files but especially lots of photos, videos, and other captured memories that I would like to save for posterity. Pictures of my kids on the day they were born and the like. Size is on the order of 
+I have a personal data trove, containing many types of files but especially lots of photos, videos, and other captured memories that I would like to save for posterity. Pictures of my kids on the days they were born and the like. Size is on the order of 
 
 Some nasty things I want to try to avoid/mitigate:
 
