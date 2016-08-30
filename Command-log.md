@@ -10,4 +10,8 @@ Mount new drive:
 
 `sudo mount /dev/sda /mnt`
 
+Show more details about mounted btrfs volume:
+
+`sudo btrfs filesystem df /mnt`
+
 
